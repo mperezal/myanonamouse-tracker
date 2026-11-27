@@ -1,0 +1,2 @@
+Para descargas .torrent de MAM (se crean con `python3 -m mam save N`).
+No subir aquí tu mam_id.

@@ -1,0 +1,9 @@
+[project]
+name = "mam"
+version = "1.0.0"
+description = "Search MyAnonaMouse via its JSON API (mam_id cookie), download .torrent files or send to a client"
+requires-python = ">= 3.10"
+dependencies = []
+
+[project.scripts]
+mam = "mam.__main__:main"
